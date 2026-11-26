@@ -1,0 +1,8 @@
+@PACKAGE_INIT@
+
+# startup has no public dependency beyond the C++ standard library and the platform
+# SDK; Threads is linked privately and therefore does not need find_dependency here.
+
+include("${CMAKE_CURRENT_LIST_DIR}/startupTargets.cmake")
+
+check_required_components(startup)
