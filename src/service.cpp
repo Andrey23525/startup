@@ -125,7 +125,7 @@ namespace startup {
 #ifdef _WIN32
         if(spec.account == Account::CurrentUser) {
             return Error::make(ErrorCode::Unsupported,
-                "Windows services cannot run as an interactive user without stored credentials",
+                "Windows services cannot run as an interactive user without stored credentials", 0,
                 "use startup::setAutostartEnabled for per-user login start instead of a service");
         }
 #else

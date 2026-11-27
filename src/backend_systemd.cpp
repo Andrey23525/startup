@@ -23,7 +23,7 @@
 #include <sys/stat.h>
 #include <unistd.h>
 
-#include "process.h"
+#include "process_posix.h"
 #include "startup/runtime.h"
 #include "stopwatcher.h"
 #include "systemd_unit.h"
